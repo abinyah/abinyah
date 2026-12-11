@@ -1,6 +1,6 @@
 # Abinyah Walker
 
-**Senior IT Engineer II @ SpotHero** · Founder, **myDMDi Technology & Design**
+**Senior IT Engineer II @ SpotHero** 
 IT Security · DevOps · Full-Stack · AI/MCP Integrations
 
 📍 Canada · 🇨🇦 English / Français
