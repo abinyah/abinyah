@@ -3,7 +3,7 @@
 **Senior IT Engineer II @ SpotHero** · Founder, **myDMDi Technology & Design**
 IT Security · DevOps · Full-Stack · AI/MCP Integrations
 
-📍 Regina, Saskatchewan, Canada · 🇨🇦 English / Français
+📍 Canada · 🇨🇦 English / Français
 
 ---
 
